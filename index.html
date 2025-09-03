@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta
+      charset="utf-8"
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+      description="xxx"
+    />
+    <title>Titre</title>
+    <link rel="stylesheet" href="../Bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="./Assets/style.css" />
+    <script src="./Scripts/config.js" defer></script>
+    <script src="./Scripts/script.js" defer></script>
+    <script src="./Scripts/main.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <h1>TotalTip</h1>
+      <p class="description">
+        Ne perdez plus de temps avec des calculs interminables ! TotalTip vous
+        permet de calculer directement vos pourboires, ainsi que le total a
+        payer. L'essayer, c'est l'adopter.
+      </p>
+    </header>
+
+    <main>
+      <div class="general">
+        <div>
+          <p>Entrez le montant du salaire a payer :</p>
+          <input type="text" name="Montant" id="montant" />
+          <p>Choisissez le pourcentage du pourboire :</p>
+          <select name="pourcentage de pourboire" id="pourcentage">
+            <option>5%</option>
+            <option>10%</option>
+            <option>15%</option>
+          </select>
+          <button id="btn">Calculer</button>
+          <p id="zoneResultat"></p>
+        </div>
+      </div>
+    </main>
+
+    <footer></footer>
+  </body>
+</html>

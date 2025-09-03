@@ -1,0 +1,36 @@
+html {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+header {
+    background-color: rgb(106, 163, 163);
+    justify-items: center;
+    padding-bottom: 10px;
+    border-bottom: solid black;
+}
+
+p{
+    font-size: 19px;
+    font-family: "calibri";
+}
+
+main{
+    background-color: rgb(143, 146, 146);
+    height: 100%;
+}
+
+.general{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    
+}
+
